@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="Calculadora.css">
+</head>
+<body>
+    <div class="Main-calcu">
+        <h1>Calculadora</h1>
+        <p>Escolha um Numero: <input id="num1"></p>
+        <p>Escolha uma Operação:<br>1 - Soma<br>2 - Subtração<br>3 - Multiplicação<br>4 - Divisão<br><input id="operation"></p>
+        <p>Escolha outro numero: <input id="num2"></p>
+
+        <button id="ope">GO!</button>
+
+        <p>O Resultado é: <span id="Resultado">0000</span></p>
+    </div>
+
+   <!--É necessario que o link do script fique no final da pagina caso ele dependa da existencia de algum elemento html, nesse caso o meu script depende da existencia de tudo -->
+    <script src="scripts.js"></script>
+</body>
+</html>
